@@ -1,130 +1,130 @@
 [comment]: <This page is purely for the online implementation hosted in a Wiki on Github: https://github.com/TheGetch/TJ-JPT/wiki. If viewing in Joplin, please ignore, delete, etc.>
 # [Home](https://github.com/TheGetch/TJ-JPT/wiki)
-## 1. Recon
+## 1. [Recon](https://github.com/TheGetch/TJ-JPT/wiki/Recon-General-Notes)
 ### Ping Sweep
-  - Ping Sweep: Windows Method
-  - Ping Sweep: Bash Method
-  - NetDiscover (ARP Scanning)
-  - Nbtscan
-  - Ping Sweep: Python Method
-  - Ping Sweep: PowerShell Method
-  - Ping Sweep: Nmap method
+  - [Ping Sweep: Windows Method](https://github.com/TheGetch/TJ-JPT/wiki/Ping-Sweep_-Windows-Method)
+  - [Ping Sweep: Bash Method](https://github.com/TheGetch/TJ-JPT/wiki/Ping-Sweep_-Bash-Method)
+  - [NetDiscover (ARP Scanning](https://github.com/TheGetch/TJ-JPT/wiki/NetDiscover-(ARP-Scanning))
+  - [Nbtscan](https://github.com/TheGetch/TJ-JPT/wiki/Nbtscan)
+  - [Ping Sweep: Python Method](https://github.com/TheGetch/TJ-JPT/wiki/Ping-Sweep_-Python-Method)
+  - [Ping Sweep: PowerShell Method](https://github.com/TheGetch/TJ-JPT/wiki/Ping-Sweep_-PowerShell-Method)
+  - [Ping Sweep: Nmap method](https://github.com/TheGetch/TJ-JPT/wiki/Ping-Sweep_-Nmap-method)
 #### CIDR to IP
-- Generating IP list from CIDR
-- CIDR to IP Script
+- [Generating IP list from CIDR](https://github.com/TheGetch/TJ-JPT/wiki/Generating-IP-list-from-CIDR)
+- [CIDR to IP Script](https://github.com/TheGetch/TJ-JPT/wiki/CIDR-to-IP-Script)
 ## 2. Enumeration
-### Enumeration General Notes
-- Responder
-- Impacket General Notes
-- Impacket Kerberoasting
-### Host/Port Scanning
+### [Enumeration General Notes](https://github.com/TheGetch/TJ-JPT/wiki/Enumeration-General-Notes)
+- [Responder](https://github.com/TheGetch/TJ-JPT/wiki/Responder)
+- [Impacket General Notes](https://github.com/TheGetch/TJ-JPT/wiki/Impacket-General-Notes)
+- [Impacket Kerberoasting](https://github.com/TheGetch/TJ-JPT/wiki/Impacket-Kerberoasting)
+### [Host/Port Scanning](https://github.com/TheGetch/TJ-JPT/wiki/Once-a-list-of-hosts-that-are-alive-on-the-network)
   - #### Port Scanning Tools
-    - Nmap Port Scanning
-	- Nmap Port Scanning: Aggressive
-	- Nmap Port Scanning: Slow/Steathly
-	- Masscan
-	- unicornscan
-	- Ad hoc netcat port scanner (no service enumeration) 
+    - [Nmap Port Scanning](https://github.com/TheGetch/TJ-JPT/wiki/Nmap-Port-Scanning)
+	- [Nmap Port Scanning: Aggressive](https://github.com/TheGetch/TJ-JPT/wiki/Nmap-Port-Scanning_-Aggressive)
+	- [Nmap Port Scanning: Slow/Steathly](https://github.com/TheGetch/TJ-JPT/wiki/Nmap-Port-Scanning_-Slow_Steathly)
+	- [Masscan](https://github.com/TheGetch/TJ-JPT/wiki/Masscan)
+	- [unicornscan](https://github.com/TheGetch/TJ-JPT/wiki/unicornscan)
+	- [Ad hoc netcat port scanner (no service enumeration)](https://github.com/TheGetch/TJ-JPT/wiki/Ad-hoc-netcat-port-scanner-(no-service-enumeration)
 ### Services
-#### 01. FTP (21)
-#### 02. SSH (22)
-#### 03. SMTP (25)
-#### 04. DNS (53)
+#### [01. FTP (21)](https://github.com/TheGetch/TJ-JPT/wiki/FTP-Enumeration-Tools)
+#### [02. SSH (22)](https://github.com/TheGetch/TJ-JPT/wiki/SSH-Enumeration-Tools)
+#### [03. SMTP (25)](https://github.com/TheGetch/TJ-JPT/wiki/SMTP-Enumeration-Tools)
+#### [04. DNS (53)](https://github.com/TheGetch/TJ-JPT/wiki/DNS-Enumeration-Tools)
 #### 05. HTTP (80,443,8080,8443,etc.)
-- HTTP General Notes
-- SQL Injection General Notes
-- SQL Injection Enumeration Basics
-- SQLi - DB2 (IBM)
-- \*SQLi - MySQL
-- \*SQLi - Postgres
-- SQLi - MSSQL
-- SQLi - Oracle
-- Deserialization Basics
-- Deserialization: Java - General
-- Deserialization: Java - RichFaces
-- Deserialization: .NET
-- WebFOCUS
-- Out of band exploitation
-- XSS Cheatsheet
-- XXE Cheatsheet
-- Server-Side Template Injection (SSTI) Help
-- Intigriti Bug Bounty Tips
-#### 06. POP3 (110)
-#### 07. SMB (139,445)
-#### 08. SNMP (161,162)
-#### 09. LDAP (389)
-#### 10. MS-SQL or MySQL (1433,3306)
-#### 11. RDP (3389)
-#### 12. Winrm (5985)
-#### 13. Memcache (11221)
+- [HTTP General Notes](https://github.com/TheGetch/TJ-JPT/wiki/HTTP-General-Notes)
+- [SQL Injection General Notes](https://github.com/TheGetch/TJ-JPT/wiki/SQL-Injection-General-Notes)
+- [SQL Injection Enumeration Basics](https://github.com/TheGetch/TJ-JPT/wiki/SQL-Injection-Enumeration-Basics)
+- [SQLi - DB2 (IBM)](https://github.com/TheGetch/TJ-JPT/wiki/SQLi---DB2-(IBM))
+- [\*SQLi - MySQL](https://github.com/TheGetch/TJ-JPT/wiki/SQLi---MySQL)
+- [\*SQLi - Postgres](https://github.com/TheGetch/TJ-JPT/wiki/SQLi---Postgres)
+- [SQLi - MSSQL](https://github.com/TheGetch/TJ-JPT/wiki/SQLi---MSSQL)
+- [SQLi - Oracle](https://github.com/TheGetch/TJ-JPT/wiki/SQLi---Oracle)
+- [Deserialization Basics](https://github.com/TheGetch/TJ-JPT/wiki/Deserialization-Basics)
+- [Deserialization: Java - General](https://github.com/TheGetch/TJ-JPT/wiki/Deserialization_-Java---General)
+- [Deserialization: Java - RichFaces](https://github.com/TheGetch/TJ-JPT/wiki/Deserialization_-Java---RichFaces)
+- [Deserialization: .NET](https://github.com/TheGetch/TJ-JPT/wiki/Deserialization_-.NET)
+- [WebFOCUS](https://github.com/TheGetch/TJ-JPT/wiki/WebFOCUS)
+- [Out of band exploitation](https://github.com/TheGetch/TJ-JPT/wiki/Out-of-band-exploitation)
+- [XSS Cheatsheet](https://github.com/TheGetch/TJ-JPT/wiki/XSS-Cheatsheet)
+- [XXE Cheatsheet](https://github.com/TheGetch/TJ-JPT/wiki/XXE-Cheatsheet)
+- [Server-Side Template Injection (SSTI) Help](https://github.com/TheGetch/TJ-JPT/wiki/Server-Side-Template-Injection-(SSTI)-Help)
+- [Intigriti Bug Bounty Tips](https://github.com/TheGetch/TJ-JPT/wiki/Intigriti-Bug-Bounty-Tips)
+#### [06. POP3 (110)](https://github.com/TheGetch/TJ-JPT/wiki/POP3-Enumeration-Tools)
+#### [07. SMB (139,445)](https://github.com/TheGetch/TJ-JPT/wiki/SMB-Enumeration-Tools)
+#### [08. SNMP (161,162)](https://github.com/TheGetch/TJ-JPT/wiki/SNMP-Enumeration-Tools)
+#### [09. LDAP (389)](https://github.com/TheGetch/TJ-JPT/wiki/LDAP-Enumeration-Tools)
+#### [10. MS-SQL or MySQL (1433,3306)](https://github.com/TheGetch/TJ-JPT/wiki/MS-SQL-and-MySQL-Enumeration-Tools)
+#### [11. RDP (3389)](https://github.com/TheGetch/TJ-JPT/wiki/RDP-Enumeration-Tools)
+#### [12. Winrm (5985)](https://github.com/TheGetch/TJ-JPT/wiki/Winrm-Enumeration-Tools)
+#### [13. Memcache (11221)](https://github.com/TheGetch/TJ-JPT/wiki/Memcache-Enumeration-Tools)
 ## 3. Exploitation
-### Exploitation General Notes
-- Bypass Windows Amsi
-- Bypassing AV
-- Msfvenom
-- Netcat Tips
+### [Exploitation General Notes](https://github.com/TheGetch/TJ-JPT/wiki/Exploitation-General-Notes)
+- [Bypass Windows Amsi](https://github.com/TheGetch/TJ-JPT/wiki/Bypass-Windows-Amsi)
+- [Bypassing AV](https://github.com/TheGetch/TJ-JPT/wiki/Bypassing-AV)
+- [Msfvenom](https://github.com/TheGetch/TJ-JPT/wiki/Msfvenom)
+- [Netcat Tips](https://github.com/TheGetch/TJ-JPT/wiki/Netcat-Tips)
 ## 4. Post Exploiation
-### Post Exploitation General Notes
-- C2 Frameworks
-- BloodHound
-- Powershell Empire Quick Start Cheatsheet
-- Pivoting/Tunneling
-- Impacket
-- Rubeus
-- Mimikatz
-### Editable Service
-### File System Information
-### Installed Applications
-### Network
-### Privilege Escalation
-### Running Processes
-### Scheduled Jobs/Tasks
-### System Exploitation
-### Users and Groups
-
+### [Post Exploitation General Notes](https://github.com/TheGetch/TJ-JPT/wiki/Post-Exploitation-General-Notes)
+- [C2 Frameworks](https://github.com/TheGetch/TJ-JPT/wiki/C2-Frameworks)
+- [BloodHound](https://github.com/TheGetch/TJ-JPT/wiki/BloodHound)
+- [Powershell Empire Quick Start Cheatsheet](https://github.com/TheGetch/TJ-JPT/wiki/Powershell-Empire-Quick-Start-Cheatsheet)
+- [Pivoting/Tunneling](https://github.com/TheGetch/TJ-JPT/wiki/Pivoting_Tunneling)
+- [Impacket](https://github.com/TheGetch/TJ-JPT/wiki/Impacket)
+- [Rubeus](https://github.com/TheGetch/TJ-JPT/wiki/Rubeus)
+- [Mimikatz](https://github.com/TheGetch/TJ-JPT/wiki/Mimikatz)
+### [Editable Service](https://github.com/TheGetch/TJ-JPT/wiki/Editable-Service)
+### [Privilege Escalation](https://github.com/TheGetch/TJ-JPT/wiki/PrivX-Guides)
+### [Scheduled Jobs/Tasks](https://github.com/TheGetch/TJ-JPT/wiki/Scheduled-Jobs-Tasks-General-Notes)
 ## 5. High Value Information
 ### Hashes
-- Identifying Hash Types
-- Dumping Hashes
+- [Identifying Hash Types](https://github.com/TheGetch/TJ-JPT/wiki/Identifying-Hash-Types)
+- [Dumping Hashes](https://github.com/TheGetch/TJ-JPT/wiki/Dumping-Hashes)
   - 1. Cracking Hashes Offline
+    - [Hashcat](https://github.com/TheGetch/TJ-JPT/wiki/Hashcat)
+    - [John The Ripper](https://github.com/TheGetch/TJ-JPT/wiki/John-The-Ripper)
+    - [crackmapexec](https://github.com/TheGetch/TJ-JPT/wiki/crackmapexec)
+    - [psexec.py](https://github.com/TheGetch/TJ-JPT/wiki/psexec.py)
+    - [Wordlists](https://github.com/TheGetch/TJ-JPT/wiki/Wordlists)
+    - [Cracking WEP/WPA/WPA 2 PSK Authetication](https://github.com/TheGetch/TJ-JPT/wiki/Cracking-WEP_WPA_WPA-2-PSK-Authetication)
   - 2. Cracking Hashes Online
+    - [Medusa](https://github.com/TheGetch/TJ-JPT/wiki/Medusa)
+	- [Hydra](https://github.com/TheGetch/TJ-JPT/wiki/Hydra)
 ## 6. Reporting
-- OSCP Report Template
-- Tips for Writing a Report
+- [OSCP Report Template](https://github.com/TheGetch/TJ-JPT/wiki/OSCP-Report-Template)
+- [Tips for Writing a Report](https://github.com/TheGetch/TJ-JPT/wiki/Tips-for-Writing-a-Report)
 ## 7. Random Notes/Useful Tidbits
-- Metasploit Meterpreter Migrate Process
-- XSS Client side redirects
-- VMWare Port Forwarding
-- Veil Simple Usage
-- SSH: Generate OpenSSL RSA Key Pair from the Command Line
-- Skipfish
-- sed & awk: set root password in etc/shadow
-- Search for ssh key quickly
-- Python Proxy to Burp
-- Python Convert .py to .exe
-- PuttySCP Commands
-- Powershell tidbits
-- Password List - Generate quick list 
-- OS Enumeration - Ping
-- Kerberos: Get KDC name and DNS name
-- Impacket Scripts Error
-- Gcc Compile Windows Executable in Linux
-- Find Command: Filter out permission denied errors
-- Excel Injection
-- Digitally Sign Files (PowerShell Example)
-- CSRF Tokens as Cookie Note
-- Clear bash
-- Burp Intruder Match/Replace
-- Apache headers Test
-- Windows Trial VMs
-- Subdomain Brute Force
-- Spawning TTY Shell
-- Reserve Shell Cheat Sheet
-- Pass-the-Hash
-- Common Meterpreter Commands
-- msfvenom
-- gcc & wine
-- File Transfers
-- Enable RDP - Windows
-- DNS Reverse Lookup Brute Force
-- Adding Users
+- [Metasploit Meterpreter Migrate Process](https://github.com/TheGetch/TJ-JPT/wiki/Metasploit-Meterpreter-Migrate-Process)
+- [XSS Client side redirects](https://github.com/TheGetch/TJ-JPT/wiki/XSS-Client-side-redirects)
+- [VMWare Port Forwarding](https://github.com/TheGetch/TJ-JPT/wiki/VMWare-Port-Forwarding)
+- [Veil Simple Usage](https://github.com/TheGetch/TJ-JPT/wiki/Veil-Simple-Usage)
+- [SSH: Generate OpenSSL RSA Key Pair from the Command Line](https://github.com/TheGetch/TJ-JPT/wiki/SSH_-Generate-OpenSSL-RSA-Key-Pair-from-the-Comman)
+- [Skipfish](https://github.com/TheGetch/TJ-JPT/wiki/Skipfish)
+- [sed & awk: set root password in etc/shadow](https://github.com/TheGetch/TJ-JPT/wiki/sed-&-awk_-set-root-password-in-etc_shadow)
+- [Search for ssh key quickly](https://github.com/TheGetch/TJ-JPT/wiki/Search-for-ssh-key-quickly)
+- [Python Proxy to Burp](https://github.com/TheGetch/TJ-JPT/wiki/Python-Proxy-to-Burp)
+- [Python Convert .py to .exe](https://github.com/TheGetch/TJ-JPT/wiki/Python-Convert-.py-to-.exe)
+- [PuttySCP Commands](https://github.com/TheGetch/TJ-JPT/wiki/PuttySCP-Commands)
+- [Powershell tidbits](https://github.com/TheGetch/TJ-JPT/wiki/Powershell-tidbits)
+- [Password List - Generate quick list](https://github.com/TheGetch/TJ-JPT/wiki/Password-List---Generate-quick-list)
+- [OS Enumeration - Ping](https://github.com/TheGetch/TJ-JPT/wiki/OS-Enumeration---Ping)
+- [Kerberos: Get KDC name and DNS name](https://github.com/TheGetch/TJ-JPT/wiki/Kerberos_-Get-KDC-name-and-DNS-name)
+- [Impacket Scripts Error](https://github.com/TheGetch/TJ-JPT/wiki/Impacket-Scripts-Error)
+- [Gcc Compile Windows Executable in Linux](https://github.com/TheGetch/TJ-JPT/wiki/Gcc-Compile-Windows-Executable-in-Linux)
+- [Find Command: Filter out permission denied errors](https://github.com/TheGetch/TJ-JPT/wiki/Filter-out-permission-denied-errors-from-find-comm)
+- [Excel Injection](https://github.com/TheGetch/TJ-JPT/wiki/Excel-Injection)
+- [Digitally Sign Files (PowerShell Example)](https://github.com/TheGetch/TJ-JPT/wiki/Digitally-Sign-Files-(PowerShell-Example))
+- [CSRF Tokens as Cookie Note](https://github.com/TheGetch/TJ-JPT/wiki/CSRF-Tokens-as-Cookie-Note)
+- [Clear bash](https://github.com/TheGetch/TJ-JPT/wiki/Clear-bash)
+- [Burp Intruder Match/Replace](https://github.com/TheGetch/TJ-JPT/wiki/Burp-Intruder-Match_Replace)
+- [Apache headers Test](https://github.com/TheGetch/TJ-JPT/wiki/Apache-headers-Test)
+- [Windows Trial VMs](https://github.com/TheGetch/TJ-JPT/wiki/Windows-Trial-VMs)
+- [Subdomain Brute Force](https://github.com/TheGetch/TJ-JPT/wiki/Subdomain-Brute-Force)
+- [Spawning TTY Shell](https://github.com/TheGetch/TJ-JPT/wiki/Spawning-TTY-Shell)
+- [Reserve Shell Cheat Sheet](https://github.com/TheGetch/TJ-JPT/wiki/Reserve-Shell-Cheat-Sheet)
+- [Pass-the-Hash](https://github.com/TheGetch/TJ-JPT/wiki/Pass-the-Hash)
+- [Common Meterpreter Commands](https://github.com/TheGetch/TJ-JPT/wiki/Common-Meterpreter-Commands)
+- [gcc & wine](https://github.com/TheGetch/TJ-JPT/wiki/gcc-&-wine)
+- [File Transfers](https://github.com/TheGetch/TJ-JPT/wiki/File-Transfers)
+- [Enable RDP - Windows](https://github.com/TheGetch/TJ-JPT/wiki/Enable-RDP---Windows)
+- [DNS Reverse Lookup Brute Force](https://github.com/TheGetch/TJ-JPT/wiki/DNS-Reverse-Lookup-Brute-Force)
+- [Adding Users](https://github.com/TheGetch/TJ-JPT/wiki/Adding-Users)
