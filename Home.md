@@ -1,0 +1,14 @@
+Updated template by TheGetch based off template created by TJ Null:
+
+Twitter: 
+- https://www.twitter.com/\_TheGetch\_
+- https://twitter.com/TJ_Null
+
+Github:
+- https://github.com/TheGetch
+- https://github.com/tjnull
+
+Contribution to TJ Null's template: 
+
+If you would like to contribute to the template or provide suggestions, then you can submit an issue on the Github Repo here:
+- https://github.com/tjnull/TJ-JPT
