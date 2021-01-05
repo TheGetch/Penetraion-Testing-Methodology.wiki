@@ -1,12 +1,12 @@
 Updated template by TheGetch based off template created by TJ Null:
 
 Twitter: 
-- https://www.twitter.com/\_TheGetch\_
-- https://twitter.com/TJ_Null
+- <https://www.twitter.com/_TheGetch_>
+- <https://twitter.com/TJ_Null>
 
 Github:
-- https://github.com/TheGetch
-- https://github.com/tjnull
+- <https://github.com/TheGetch>
+- <https://github.com/tjnull>
 
 Contribution to TJ Null's template: 
 
