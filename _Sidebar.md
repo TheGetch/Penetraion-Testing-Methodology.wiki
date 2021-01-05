@@ -26,37 +26,37 @@
 	- unicornscan
 	- Ad hoc netcat port scanner (no service enumeration) 
 ### Services
-- #### 01. FTP (21)
-- #### 02. SSH (22)
-- #### 03. SMTP (25)
-- #### 04. DNS (53)
-- #### 05. HTTP (80,443,8080,8443,etc.)
-  - HTTP General Notes
-  - SQL Injection General Notes
-  - SQL Injection Enumeration Basics
-  - SQLi - DB2 (IBM)
-  - \*SQLi - MySQL
-  - \*SQLi - Postgres
-  - SQLi - MSSQL
-  - SQLi - Oracle
-  - Deserialization Basics
-  - Deserialization: Java - General
-  - Deserialization: Java - RichFaces
-  - Deserialization: .NET
-  - WebFOCUS
-  - Out of band exploitation
-  - XSS Cheatsheet
-  - XXE Cheatsheet
-  - Server-Side Template Injection (SSTI) Help
-  - Intigriti Bug Bounty Tips
-- #### 06. POP3 (110)
-- #### 07. SMB (139,445)
-- #### 08. SNMP (161,162)
-- #### 09. LDAP (389)
-- #### 10. MS-SQL or MySQL (1433,3306)
-- #### 11. RDP (3389)
-- #### 12. Winrm (5985)
-- #### 13. Memcache (11221)
+#### 01. FTP (21)
+#### 02. SSH (22)
+#### 03. SMTP (25)
+#### 04. DNS (53)
+#### 05. HTTP (80,443,8080,8443,etc.)
+- HTTP General Notes
+- SQL Injection General Notes
+- SQL Injection Enumeration Basics
+- SQLi - DB2 (IBM)
+- \*SQLi - MySQL
+- \*SQLi - Postgres
+- SQLi - MSSQL
+- SQLi - Oracle
+- Deserialization Basics
+- Deserialization: Java - General
+- Deserialization: Java - RichFaces
+- Deserialization: .NET
+- WebFOCUS
+- Out of band exploitation
+- XSS Cheatsheet
+- XXE Cheatsheet
+- Server-Side Template Injection (SSTI) Help
+- Intigriti Bug Bounty Tips
+#### 06. POP3 (110)
+#### 07. SMB (139,445)
+#### 08. SNMP (161,162)
+#### 09. LDAP (389)
+#### 10. MS-SQL or MySQL (1433,3306)
+#### 11. RDP (3389)
+#### 12. Winrm (5985)
+#### 13. Memcache (11221)
 ## 3. Exploitation
 ### Exploitation General Notes
 - Bypass Windows Amsi
