@@ -24,7 +24,7 @@
 	- [Nmap Port Scanning: Slow/Steathly](https://github.com/TheGetch/TJ-JPT/wiki/Nmap-Port-Scanning_-Slow_Steathly)
 	- [Masscan](https://github.com/TheGetch/TJ-JPT/wiki/Masscan)
 	- [unicornscan](https://github.com/TheGetch/TJ-JPT/wiki/unicornscan)
-	- [Ad hoc netcat port scanner (no service enumeration)](https://github.com/TheGetch/TJ-JPT/wiki/Ad-hoc-netcat-port-scanner-(no-service-enumeration)
+	- [Ad hoc netcat port scanner](https://github.com/TheGetch/TJ-JPT/wiki/Ad-hoc-netcat-port-scanner)
 ### Services
 #### [01. FTP (21)](https://github.com/TheGetch/TJ-JPT/wiki/FTP-Enumeration-Tools)
 #### [02. SSH (22)](https://github.com/TheGetch/TJ-JPT/wiki/SSH-Enumeration-Tools)
