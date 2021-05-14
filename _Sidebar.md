@@ -1,4 +1,6 @@
-[comment]: <This page is purely for the online implementation hosted in a Wiki on Github: https://github.com/TheGetch/TJ-JPT/wiki. If viewing in Joplin, please ignore, delete, etc.>
+_Sidebar
+
+[comment]: <This page is purely for the online implementation hosted in a Wiki on Github: https://github.com/TheGetch/TJ-JPT/wiki. If viewing in Joplin/other MarkDown viewer, please ignore, delete, etc.>
 # [Home](https://github.com/TheGetch/TJ-JPT/wiki)
 ## 1. [Recon](https://github.com/TheGetch/TJ-JPT/wiki/Recon-General-Notes)
 ### Ping Sweep

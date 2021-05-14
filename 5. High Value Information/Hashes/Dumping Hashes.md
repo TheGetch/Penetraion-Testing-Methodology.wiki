@@ -54,10 +54,10 @@ secretsdump.py -ntds /root/ntds_cracking/ntds.dit -system /root/ntds_cracking/sy
 
 Requires Root Privileges
 
-- cat /etc/shadow
+- `cat /etc/shadow`
 
-- cp /etc/passwd and shadow
-- unshadow passwd shadow 
+- `cp /etc/passwd` and `/etc/shadow`
+- `unshadow passwd shadow > unshadowed`
 
 ---
 

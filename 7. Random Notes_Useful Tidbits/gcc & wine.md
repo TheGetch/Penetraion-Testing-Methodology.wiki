@@ -16,3 +16,6 @@ Run .exe on Linux:
 ```
 wine exploit.exe x.x.x.x
 ```
+
+
+#gcc

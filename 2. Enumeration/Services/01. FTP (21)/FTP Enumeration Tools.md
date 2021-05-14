@@ -4,7 +4,7 @@ FTP Enumeration Tools
 
 ### Nmap Enumeration
 ```
-$ ls /usr/share/nmap/scripts/ | grep ftp
+$ ls -lh /usr/share/nmap/scripts/ | grep ftp
 -rw-r--r-- 1 root root 4.5K Oct 12 09:29 ftp-anon.nse
 -rw-r--r-- 1 root root 3.2K Oct 12 09:29 ftp-bounce.nse
 -rw-r--r-- 1 root root 3.1K Oct 12 09:29 ftp-brute.nse

@@ -52,6 +52,6 @@ Since the Burp Suite Proxy will be mimicking a real web server in our setup, it 
 - If you are testing https://www.example.com, then the proxy needs to listen on port 443.
 - If you are testing http://www.example.com:8080, then the proxy needs to listen on port 8080.
 
-![e01129ce6d5978e6f2c0077ab81d999e.png](../../_resources/a6e49b2b9eed491c82e92501d269f2a7.png)
+![e01129ce6d5978e6f2c0077ab81d999e.png](a6e49b2b9eed491c82e92501d269f2a7.png)
 
 From <https://www.vanstechelman.eu/security/using_skipfish_through_burpsuite> 

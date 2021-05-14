@@ -2,7 +2,7 @@ OSCP Report Template
 
 # <div align="center"> Offensive Security Lab/Exam Penetration Test Report </div>
 
-![d2550626a1c94aeebd273d43be0669c9.png](../../_resources/0e87cfbaf0a34bc58b3b4a1c5cc7a5cc.png)
+![d2550626a1c94aeebd273d43be0669c9.png](0e87cfbaf0a34bc58b3b4a1c5cc7a5cc.png)
 
 ## <div align="center">  student@emailaddress.com Student-ID </div>
 
@@ -359,7 +359,7 @@ For the exam, I used my Metasploit/Meterpreter allowance on the following machin
 
 <center>
 
-![310x310.png](../../_resources/9a6d5527bcec48a294d53adbbbacb3ad.png) 
+![310x310.png](9a6d5527bcec48a294d53adbbbacb3ad.png) 
 
 </center>
 

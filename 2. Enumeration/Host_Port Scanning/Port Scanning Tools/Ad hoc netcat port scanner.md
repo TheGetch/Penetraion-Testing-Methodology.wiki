@@ -1,4 +1,4 @@
-Ad hoc netcat port scanner (no service enumeration) 
+Ad hoc netcat port scanner
 
 # Ad hoc netcat port scanner (no service enumeration) 
 

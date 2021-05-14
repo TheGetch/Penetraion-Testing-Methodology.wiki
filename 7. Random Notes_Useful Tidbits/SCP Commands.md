@@ -1,4 +1,4 @@
-PuttySCP Commands
+SCP Commands
 
 # SCP Commands
 
