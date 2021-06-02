@@ -11,3 +11,13 @@ $ ffuf -c -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-110000.txt
 ```
 sublist3r -d google.com
 ```
+
+### subfinder
+
+```
+subfinder -d example.com
+```
+
+Add keys to:
+
+`/home/<user>/.config/subfinder/config.yaml`
